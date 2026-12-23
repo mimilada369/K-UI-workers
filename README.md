@@ -1,2 +1,2 @@
 
-https://deploy.workers.cloudflare.com/?url=https://github.com/a6216abcd/K-UI-workers
+[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/a6216abcd/K-UI-workers)
